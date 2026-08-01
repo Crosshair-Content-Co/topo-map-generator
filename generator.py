@@ -187,9 +187,10 @@ def generate_topo_video(
 
 if __name__ == "__main__":
     generate_topo_video(
-        seconds = 10, 
+        seconds = 40, 
         fps = 30, 
         size = 300,
-        speed = 0.28,
-        contour_levels = 12
+        speed = 0.12,
+        contour_levels = 12,
+        bg_color = "#242424"
     )
